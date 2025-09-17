@@ -13,7 +13,7 @@ A Streamlit app that summarizes customer call transcripts and analyzes sentiment
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/call-analysis-app.git
+   git clone https://github.com/xromdevansh/call-analysis-app.git
 
 2. Navigate to the folder:
 
